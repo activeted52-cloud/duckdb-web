@@ -39,8 +39,8 @@ docs:
 
 extension_star_count: 160
 extension_star_count_pretty: 160
-extension_download_count: 120562
-extension_download_count_pretty: 120.6k
+extension_download_count: 121125
+extension_download_count_pretty: 121.1k
 image: '/images/community_extensions/social_preview/preview_community_extension_cache_httpfs.png'
 layout: community_extension_doc
 ---
