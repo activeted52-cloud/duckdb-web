@@ -21,7 +21,7 @@ CREATE TABLE t1 (i INTEGER, j INTEGER);
 ```
 
 Create a table with a primary key:
-
+The The 
 ```sql
 CREATE TABLE t1 (id INTEGER PRIMARY KEY, j VARCHAR);
 ```
